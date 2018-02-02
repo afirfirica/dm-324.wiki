@@ -1,5 +1,6 @@
-* [Icon Preview](https://drive.google.com/open?id=1aFiuAHYEKI69si_dgCopHQThLuJ8KHt8)
-* [Preview](https://drive.google.com/open?id=19FhfnhdjS75iSdkjRDRL31n7JuLgarTy)
+* [Icon](https://drive.google.com/open?id=1egxyk4jpBrusavBdIqQXYFLxOhSugW1v)
+* [Preview-Splash-Guide](https://drive.google.com/open?id=1hPFL7PEfu4wB-8yCBzLSGVzNdBsLhA7Q)
+* [Preview-Measure](https://drive.google.com/open?id=1NjPuFcJns8V6g9g1qoQTrUa7kIy1e-Q7)
 
 First page is splash page.
 Second page is guide page will be shown in first installation.
